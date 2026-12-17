@@ -1,0 +1,10 @@
+{
+  "name": "pglite-local-postgres",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@electric-sql/pglite": "^0.3.5",
+    "@electric-sql/pglite-socket": "^0.0.10"
+  }
+}
